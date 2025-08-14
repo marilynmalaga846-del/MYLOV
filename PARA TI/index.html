@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <center>
+    <!-- Reproductor de música con borde mágico -->
+    <div class="music-box">
+        <audio id="loveAudio" controls>
+          <source src="./TE AMO ADDIAS.mpeg" type="audio/mpeg">
+</center>
+    <div class="wrap" role="main">
+        <h1 class="title">TE AMO MI AMOR ADDIAS<br></h1>
+            <p> Y ahora permanecen estas tres virtudes: la fe, la esperanza y el amor.
+             Pero la más excelente de ellas es el amor
+             (1 Corintios 13:13).</p>
+
+            
+        <div class="gallery" aria-hidden="false">
+          <!-- Side hearts (left) -->
+          <div class="side-hearts" aria-hidden="true">
+            <!-- Reemplaza las URLs href por tus propias imágenes -->
+            <svg class="heart-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="corazón 1">
+              <defs>
+                <clipPath id="heartClip1">
+                  <path d="M50 85 L15 50 C5 40 5 25 20 18 C32 11 43 20 50 30 C57 20 68 11 80 18 C95 25 95 40 85 50 Z"/>
+                </clipPath>
+              </defs>
+              <image href="./1.jpeg" width="100" height="100" preserveAspectRatio="xMidYMid slice" clip-path="url(#heartClip1)"></image>
+            </svg>
+    
+            <svg class="heart-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="corazón 2">
+              <defs>
+                <clipPath id="heartClip2">
+                  <path d="M50 85 L15 50 C5 40 5 25 20 18 C32 11 43 20 50 30 C57 20 68 11 80 18 C95 25 95 40 85 50 Z"/>
+                </clipPath>
+              </defs>
+              <foreignObject width="100" height="100" clip-path="url(#heartClip2)">
+                <video 
+                    width="100%" 
+                    height="100%" 
+                    autoplay 
+                    muted 
+                    loop 
+                    playsinline 
+                    style="object-fit: cover;">
+                  <source src="./2.mp4" type="video/mp4">
+                </video>
+              </foreignObject>
+            </svg>
+          </div>
+
+
+
+           <div class="center-rose" id="ramoRosas">
+            <img src="./image-removebg-preview.png" alt="Ramo de rosas azules">
+          </div>
+    
+          <!-- Side hearts (right) -->
+          <div class="side-hearts" aria-hidden="true">
+            <svg class="heart-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="corazón 3">
+              <defs>
+                <clipPath id="heartClip3">
+                  <path d="M50 85 L15 50 C5 40 5 25 20 18 C32 11 43 20 50 30 C57 20 68 11 80 18 C95 25 95 40 85 50 Z"/>
+                </clipPath>
+              </defs>
+              <image href="./3.jpeg" width="100" height="100" preserveAspectRatio="xMidYMid slice" clip-path="url(#heartClip3)"></image>
+            </svg>
+    
+            <svg class="heart-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="corazón 4">
+              <defs>
+                <clipPath id="heartClip4">
+                  <path d="M50 85 L15 50 C5 40 5 25 20 18 C32 11 43 20 50 30 C57 20 68 11 80 18 C95 25 95 40 85 50 Z"/>
+                </clipPath>
+              </defs>
+              <foreignObject width="100" height="100" clip-path="url(#heartClip2)">
+                <video 
+                    width="100%" 
+                    height="100%" 
+                    autoplay 
+                    muted 
+                    loop 
+                    playsinline 
+                    style="object-fit: cover;">
+                  <source src="./7.mp4" type="video/mp4">
+                </video>
+            </svg>
+          </div>
+        </div>
+    
+        <p class="sub"></p>
+      </div>
+    
+      <!-- Layer for floating hearts -->
+      <div class="float-layer" aria-hidden="true"></div>
+    
+      <!-- Subtle sparkle overlay (pure CSS/SVG) -->
+      <svg class="sparkles" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="g1" cx="50%" cy="20%" r="45%">
+            <stop offset="0%" stop-color="#9fd1ff" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#2b66c8" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect x="0" y="0" width="1200" height="800" fill="url(#g1)"/>
+        <!-- chispitas -->
+        <circle cx="580" cy="160" r="2.5" fill="#eaf6ff" opacity="0.9">
+          <animate attributeName="r" values="2.5;6;2.5" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.9;0.15;0.9" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="650" cy="210" r="1.8" fill="#d8f0ff" opacity="0.8">
+          <animate attributeName="r" values="1.8;4;1.8" dur="2.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.8;0.12;0.8" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+      </svg>
+      <!-- Ramo de rosas -->
+<svg id="ramoRosas" style="cursor:pointer; pointer-events: all;" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+    <!-- Aquí va tu dibujo SVG del ramo de rosas -->
+    <circle cx="100" cy="150" r="80" fill="pink" stroke="red" stroke-width="4"/>
+    <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="20">🌹</text>
+  </svg>
+  
+  <!-- Corazón gigante con fotos -->
+<div id="heartModal">
+    <div class="heart-shell">
+      <button id="heartClose">✕</button>
+      <div class="heart-grid">
+        <img src="./11.jpeg" alt="">
+        <img src="./22.jpeg" alt="">
+        <img src="./33.jpeg" alt="">
+        <img src=".//44.jpeg" alt="">
+      </div>
+    </div>
+  </div>
+
+  
+  
+      <script src="flor.js"></script>
+</body>
+</html>
